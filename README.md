@@ -18,7 +18,7 @@ I'm a PhD candidate in Genetics and Molecular Biology (Bioinformatics), at the S
 
 I'm also a Collaborating Researcher at the Brazilian Biorenewables National Laboratory from Brazilian Center for Research in Energy and Materials (LNBR/CNPEM), where I work on Integrative Omics Research Group.
 
-My research interests include: Bioinformatics, Computational biology, Integrative Omics, Microbial Biodiversity and Enzyme discovery.
+My research interests include: Bioinformatics, Computational biology and Integrative Omics Data Analysis.
 
 I hold a Bachelor's degree in Science and Technology from the Ilum School of Science (Ilum/CNPEM).
 
