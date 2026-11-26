@@ -1,5 +1,17 @@
 # Hello there! 👋
 
+<div align="center">
+  <a href="https://www.linkedin.com/in/mayllon-emmanoel-pequeno-279017216/" target="_blank">
+    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="linkedin logo"  />
+  </a>
+  <a href="mailto:mayllon.pequeno@lnbr.cnpem.br" target="_blank">
+    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/microsoft-outlook/default.svg" width="52" height="40" alt="microsoft-outlook logo"  />
+  </a>
+  <a href="https://busca-cv-lattes.cnpq.br/curriculo/7428148431845850" target="_blank">
+    <img src= https://www.ufpb.br/ppgs/contents/imagens/logo-lattes.png/@@images/image.png width="44" height="40" alt="lattes logo"  />
+  </a>
+</div>
+
 
 I'm a PhD candidate in Genetics and Molecular Biology (Bioinformatics), at the State University of Campinas (Unicamp), Brazil.
 
